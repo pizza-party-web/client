@@ -1,0 +1,114 @@
+.gigCard {
+  width: 324px;
+  min-height: 510px;
+  // border: 1px solid rgb(237, 236, 236);
+  border: 1px solid rgb(228, 228, 228);
+  margin-bottom: 40px;
+  /*width: 324px;
+  min-height: 470px;
+  border: 1px solid #e4e4e4;
+  border-radius: 10px;
+  overflow: hidden;
+  background: #fff;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  display: flex;
+  flex-direction: column;*/
+  
+
+  img {
+    width: 324px;
+    height: 220px;
+    object-fit: cover;
+  }
+
+  .info {
+    padding: 10px 20px 10px 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    /*flex: 1; 
+    padding: 12px;*/
+
+    .user {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+
+      img {
+        width: 26px;
+        height: 26px;
+        border-radius: 50%;
+        object-fit: cover;
+      }
+
+      span {
+      }
+    }
+
+    p {
+      color: #111;
+    }
+
+    .star {
+      display: flex;
+      align-items: center;
+      gap: 5px;
+
+      img {
+        height: 14px;
+        width: 14px;
+      }
+
+      span {
+        font-size: 14px;
+        font-weight: bold;
+        color: #ffc108;
+      }
+    }
+  }
+
+  hr {
+    border: none;             
+    border-top: 1px solid #e4e4e4; 
+    margin: 0; 
+  }
+
+  .detail {
+    padding: 10px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    /*border-top: 1px solid #eee;
+    padding: 10px 12px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: auto;*/
+
+    img {
+      width: 16px;
+      height: 16px;
+      cursor: pointer;
+      object-fit: cover;
+    }
+
+    .price {
+      span {
+        color: #999;
+        font-size: 12px;
+      }
+
+      h2 {
+        color: #555;
+        font-size: 18px;
+        font-weight: 400;
+        text-align: end;
+      }
+
+      sup {
+        font-size: 12px;
+        font-weight: 300;
+      }
+    }
+  }
+}
